@@ -1,41 +1,48 @@
 Meeting minutes 1
-Date & Time:  
-Location: 
+Date & Time: 29/09/2021  
+Location: Discord
 
  
-Minutes Taken By: 
-Present: 
-Absent:  
+Minutes Taken By: Mathilde Therrien-Quintal 
+Present: Arsany, Krishnna, Sherief, Wang Ziming, Mathilde, Ruowei
+Absent: N/A
 
 
 This Meeting's Agenda:
 * Make sure everyone knows how to use Github
 * Define the 3 core features
 * Go through the grading Scheme Sprint 1 
+* Finding a team lead
 
 Last Meeting Minutes Actions:  
 
-Action #    
+Action # 1
 
-Description  
+Description  Finding team lead; Arsany  
 
-Comment (complete, incomplete, etc.)   
+Comment (complete, incomplete, etc.)   Completed
 
 
 
 
 Next Meeting's Action
 
-Action #    
+Action # 1    
 
-Description 
+Description: Creating Issues 
 
-Responsible   
+Responsible:   Everyone
 
-Due date   
+Due date   30/09/2021
 
  
+Action # 2  
 
+Description: Pull Resquest and review them
+
+Responsible:   Everyone
+
+Due date   30/09/2021
  
 
  
