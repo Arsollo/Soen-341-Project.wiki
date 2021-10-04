@@ -18,9 +18,9 @@ Last Meeting Minutes Actions:
 
 Action # 1
 
-Description  Finding team lead; Arsany  
+Description:  Finding team lead; Arsany  
 
-Comment (complete, incomplete, etc.)   Completed
+Comment (complete, incomplete, etc.):   Completed
 
 
 
@@ -35,6 +35,7 @@ Responsible:   Everyone
 
 Due date   30/09/2021
 
+Comment (complete, incomplete, etc.): Completed
  
 Action # 2  
 
@@ -43,6 +44,27 @@ Description: Pull Resquest and review them
 Responsible:   Everyone
 
 Due date   30/09/2021
+
+Comment (complete, incomplete, etc.): Completed
+
+Meeting minutes 2
+Date & Time: 04/10/2021
+Location: Discord
+
+Minutes Taken By: Krishnna Shanmugam
+Present: Arsany, Krishnna, Mathilde, Ruowei, Grecia
+Absent: Sherief, Wang Ziming
+
+This Meeting's Agenda:
+* Discuss sprint 1 for those who were absent
+* Discuss project stack to be used
+* Organize recurrent meetings
+* 
+
+
+
+
+
  
 
  
