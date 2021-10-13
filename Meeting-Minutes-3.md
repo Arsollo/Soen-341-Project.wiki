@@ -25,10 +25,10 @@ Description:
 Task: 
 1- Sign up page (name of page: Office Hours) : Grecia & Mathilde 
 2- Create an account : Grecia & Mathilde
-3- User profil page : Arsollo
+3- User profil page : Arsollo 
 4- Main Page (Image) : Krishnna
-4- Questionnaire Page: Sherief
-
+5- Questionnaire Page: Sherief
+6- User information page (Change info, delete account) :
 
 Action # 3 
 
