@@ -4,7 +4,7 @@ Location: Discord
 
  
 Minutes Taken By: Mathilde Therrien-Quintal 
-Present: Arsany, Krishnna, Mathilde, Grecia
+Present: Arsany, Krishnna, Mathilde, Grecia, sherief
 Absent: 
 
 
@@ -19,18 +19,22 @@ Action # 1
 
 Description: The language will be python, flask structure
 
-
-
-
-
-Next Meeting's Action
-
-Action # 1    
+Action # 2
 
 Description: 
+Task: 
+1- Sign up page (name of page: Office Hours) : Grecia & Mathilde 
+2- Create an account : Grecia & Mathilde
+3- User profil page : Arsollo
+4- Main Page (Image) : Krishnna
+4- Questionnaire Page: Sherief
 
-Responsible:   Everyone
 
-Due date   30/09/2021
+Action # 3 
 
-Comment (complete, incomplete, etc.): Completed
+Description: Create a flow (balsamic)
+
+Next Meeting's Action
+Finishing all the task described before Sunday night 6pm. 
+
+
